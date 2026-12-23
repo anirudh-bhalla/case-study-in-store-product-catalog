@@ -69,3 +69,11 @@ At read time the store’s session supplies country / locale; the backend joins 
 - Not a claim of sole authorship of the engineering stack  
 
 For interview depth, I can walk through trade-offs (why join in the consumer, why price is by country and stock by warehouse) without sharing employer-confidential material.
+
+---
+
+## Interactive demo
+
+Fake UI (original code, fictional brand):  
+https://anirudh-bhalla.github.io/store-catalog-demo/  
+Repo: https://github.com/anirudh-bhalla/store-catalog-demo
